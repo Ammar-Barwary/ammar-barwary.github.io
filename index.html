@@ -1,77 +1,113 @@
 <!doctype html>
 <html lang="kmr-Arab-IQ" dir="rtl">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="بەرنامەساز، پەرەپێدەری ئەپان و دیزاینەری بنگەهێن داتایێ. بەکالۆریۆس د بەڕێڤەبرنا تەکنەلۆژیا زانیاریان دا، ژ زانکۆیا پۆلیتەکنیکا دهۆکێ." data-ar-content="مبرمج ومطوّر تطبيقات ومصمّم قواعد بيانات. حاصل على بكالوريوس في إدارة تقنية المعلومات من جامعة دهوك التقنية.">
-  <meta name="theme-color" content="#f6f7fb">
+  <meta name="description"
+    content="بەرنامەساز، پەرەپێدەری ئەپان و دیزاینەری بنگەهێن داتایێ. بەکالۆریۆس د بەڕێڤەبرنا تەکنەلۆژیا زانیاریان دا، ژ زانکۆیا پۆلیتەکنیکا دهۆکێ."
+    data-ar-content="مبرمج ومطوّر تطبيقات ومصمّم قواعد بيانات. حاصل على بكالوريوس في إدارة تقنية المعلومات من جامعة دهوك التقنية.">
+  <meta name="theme-color" content="#f6f8f6">
   <title data-ar-text="عمار برواري">عمار بەرواری</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="image/logo.jpg" type="image/jpeg">
+  <script src="site-layout.js" defer></script>
   <script src="language.js" defer></script>
 </head>
+
 <body>
-  <a class="skip-link" href="#main" data-ar-text="انتقل إلى المحتوى">بڕۆ بۆ ناڤەرۆکێ</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="index.html"><img src="image/logo.jpg" width="36" height="36" alt=""> <span data-ar-text="عمار برواري">عمار بەرواری</span></a>
-      <nav class="section-nav" aria-label="بەشێن ماڵپەڕی" data-ar-aria-label="أقسام الموقع"><a href="#about" data-ar-text="نبذة عني">دەربارەی من</a><a href="#services" data-ar-text="الخدمات">خزمەتگوزاری</a><a href="#apps" data-ar-text="التطبيقات">ئەپ</a><a href="#skills" data-ar-text="المهارات">شارەزایی</a></nav>
-      <div class="languages" role="group" aria-label="زمانێ ماڵپەڕی" data-ar-aria-label="لغة الموقع" hidden><button type="button" lang="kmr-Arab-IQ" data-language="kmr-Arab-IQ" aria-pressed="true">کوردی بادینی</button><button type="button" lang="ar" data-language="ar" aria-pressed="false">العربية</button></div>
-    </div>
-  </header>
+  <div data-site-header="home"></div>
 
   <main id="main" class="wrap">
     <section id="about" class="hero" aria-labelledby="intro">
-      <div>
-        <p class="greeting" data-ar-text="مرحباً، أنا">سلاڤ، ئەز</p>
-        <h1 id="intro" data-ar-text="عمار برواري">عمار بەرواری</h1>
-        <p class="role" data-ar-text="مبرمج ومطوّر تطبيقات ومصمّم قواعد بيانات">بەرنامەساز، پەرەپێدەری ئەپان و دیزاینەری بنگەهێن داتایێ</p>
-        <p class="lead" data-ar-text="حاصل على بكالوريوس في إدارة تقنية المعلومات من جامعة دهوك التقنية.">بەکالۆریۆس د بەڕێڤەبرنا تەکنەلۆژیا زانیاریان دا، ژ زانکۆیا پۆلیتەکنیکا دهۆکێ.</p>
-        <a class="button" href="#services"><span data-ar-text="استعرض الخدمات">خزمەتگوزاریان ببینە</span> <span aria-hidden="true">↓</span></a>
+      <div class="hero-copy">
+        <p class="greeting"><span class="profile-translation"><span lang="kmr-Arab-IQ">سلاڤ، ئەز</span><span lang="ar">مرحباً، أنا</span></span></p>
+        <h1 id="intro"><span class="profile-translation"><span lang="kmr-Arab-IQ">عمار بەرواری</span><span lang="ar">عمار برواري</span></span></h1>
+        <p class="role"><span class="profile-translation"><span lang="kmr-Arab-IQ">پروگرامەساز، پەرەپێدەری پروگرامان و
+          دیزاینەری بنگەهێن داتایێ</span><span lang="ar">مبرمج ومطوّر تطبيقات ومصمّم قواعد بيانات</span></span></p>
+        <p class="lead"><span class="profile-translation"><span lang="kmr-Arab-IQ">بەکالۆریۆس د
+          بەڕێڤەبرنا تەکنەلۆژیا زانیاریان دا، ژ زانکۆیا پۆلیتەکنیکا دهۆکێ.</span><span lang="ar">حاصل على بكالوريوس في إدارة تقنية المعلومات من جامعة دهوك التقنية.</span></span></p>
+        <div class="hero-actions">
+          <a class="button" href="#services"><span><span class="profile-translation"><span lang="kmr-Arab-IQ">خزمەتگوزاریان ببینە</span><span lang="ar">استعرض الخدمات</span></span></span> <span
+            aria-hidden="true">↓</span></a>
+          <a class="contact-shortcut" href="#contact"><span class="profile-translation"><span lang="kmr-Arab-IQ">پەیوەندی</span><span lang="ar">تواصل معي</span></span></a>
+        </div>
       </div>
       <div class="portrait">
-        <div class="portrait-rings" aria-hidden="true"></div>
-        <img src="image/photo.png" width="1350" height="2400" alt="عمار بەرواری" data-ar-alt="عمار برواري">
+        <div class="portrait-arch" aria-hidden="true"></div>
+        <img src="image/portrait.webp" width="810" height="1440" fetchpriority="high" alt="عمار بەرواری" data-ar-alt="عمار برواري">
       </div>
     </section>
     <section id="services" class="catalog" aria-labelledby="services-title">
       <h2 id="services-title" data-ar-text="الخدمات">خزمەتگوزاری</h2>
       <div class="service-grid">
-        <a class="service-card" href="services/app-development.html" aria-labelledby="app-development-title" aria-describedby="app-development-description">
-          <div class="banner app-development" aria-hidden="true" dir="ltr"><div class="mock-window desktop"><i></i><i></i><i></i></div><div class="mock-window phone"><i></i><i></i><i></i></div></div>
+        <a class="service-card" href="services/app-development.html" aria-labelledby="app-development-title"
+          aria-describedby="app-development-description">
+          <div class="banner app-development" aria-hidden="true" dir="ltr">
+            <div class="mock-window desktop"><i></i><i></i><i></i></div>
+            <div class="mock-window phone"><i></i><i></i><i></i></div>
+          </div>
           <div class="card-copy">
-            <h3 id="app-development-title" data-ar-text="تطوير تطبيقات الهواتف وويندوز">پەرەپێدانا ئەپێن مۆبایل و ویندۆزێ</h3>
-            <p id="app-development-description" data-ar-text="بناء تطبيقات باستخدام Flutter وDart بحسب احتياجات عملك.">دروستکرنا ئەپان ب Flutter و Dart ل دویڤ پێدڤیێن کارێ تە.</p>
-            <span class="card-action"><span data-ar-text="عرض تفاصيل الخدمة">وردەکاریێن خزمەتگوزاریێ</span> <span aria-hidden="true">←</span></span>
+            <h3 id="app-development-title" data-ar-text="تطوير تطبيقات الهواتف وويندوز">پەرەپێدانا پروگرامێن مۆبایل و
+              ویندۆزێ</h3>
+            <p id="app-development-description"
+              data-ar-text="بناء تطبيقات باستخدام &#x2066;Flutter&#x2069; و&#x2066;Dart&#x2069; بحسب احتياجات عملك.">
+              دروستکرنا پروگرامان ب &#x2066;Flutter&#x2069; و &#x2066;Dart&#x2069; ل دویڤ پێدڤیێن کارێ تە.</p>
+            <span class="card-action"><span data-ar-text="عرض تفاصيل الخدمة">وردەکاریێن خزمەتگوزاریێ</span> <span
+                aria-hidden="true">←</span></span>
           </div>
         </a>
-        <a class="service-card" href="services/database-design.html" aria-labelledby="database-design-title" aria-describedby="database-design-description">
-          <div class="banner database-design" aria-hidden="true" dir="ltr"><div class="mock-window schema"><i></i><i></i><i></i></div><div class="mock-window schema schema-secondary"><i></i><i></i><i></i></div></div>
+        <a class="service-card" href="services/database-design.html" aria-labelledby="database-design-title"
+          aria-describedby="database-design-description">
+          <div class="banner database-design" aria-hidden="true" dir="ltr">
+            <div class="mock-window schema"><i></i><i></i><i></i></div>
+            <div class="mock-window schema schema-secondary"><i></i><i></i><i></i></div>
+          </div>
           <div class="card-copy">
-            <h3 id="database-design-title" data-ar-text="تصميم قواعد البيانات وتهيئتها">دیزاین و رێکخستنا بنگەهێن داتایێ</h3>
-            <p id="database-design-description" data-ar-text="تنظيم بياناتك باستخدام SQL Server وMySQL وPostgreSQL.">دیزاین و رێکخستنا داتایان ب SQL Server، MySQL و PostgreSQL.</p>
-            <span class="card-action"><span data-ar-text="عرض تفاصيل الخدمة">وردەکاریێن خزمەتگوزاریێ</span> <span aria-hidden="true">←</span></span>
+            <h3 id="database-design-title" data-ar-text="تصميم قواعد البيانات وتهيئتها">دیزاین و رێکخستنا بنگەهێن داتایێ
+            </h3>
+            <p id="database-design-description"
+              data-ar-text="تنظيم بياناتك باستخدام &#x2066;SQL Server&#x2069; و&#x2066;MySQL&#x2069; و&#x2066;PostgreSQL&#x2069;.">
+              دیزاین و رێکخستنا داتایان ب &#x2066;SQL Server&#x2069;، &#x2066;MySQL&#x2069; و
+              &#x2066;PostgreSQL&#x2069;.</p>
+            <span class="card-action"><span data-ar-text="عرض تفاصيل الخدمة">وردەکاریێن خزمەتگوزاریێ</span> <span
+                aria-hidden="true">←</span></span>
           </div>
         </a>
-        <a class="service-card" href="services/computer-support.html" aria-labelledby="computer-support-title" aria-describedby="computer-support-description">
-          <div class="banner computer-support" aria-hidden="true" dir="ltr"><div class="mock-window monitor"><i></i><i></i><i></i></div></div>
+        <a class="service-card" href="services/computer-support.html" aria-labelledby="computer-support-title"
+          aria-describedby="computer-support-description">
+          <div class="banner computer-support" aria-hidden="true" dir="ltr">
+            <div class="mock-window monitor"><i></i><i></i><i></i></div>
+          </div>
           <div class="card-copy">
             <h3 id="computer-support-title" data-ar-text="الدعم الفني للحاسوب">پشتیڤانیا تەکنیکیا کۆمپیوتەری</h3>
-            <p id="computer-support-description" data-ar-text="تشخيص مشكلات أجهزة الحاسوب وبرامجها ومعالجتها.">پشکنین و چارەسەرکرنا کێشەیێن هاردوێر و سۆفتوێری.</p>
-            <span class="card-action"><span data-ar-text="عرض تفاصيل الخدمة">وردەکاریێن خزمەتگوزاریێ</span> <span aria-hidden="true">←</span></span>
+            <p id="computer-support-description" data-ar-text="تشخيص مشكلات أجهزة الحاسوب وبرامجها ومعالجتها.">پشکنین و
+              چارەسەرکرنا کێشەیێن هاردوێر و سۆفتوێری.</p>
+            <span class="card-action"><span data-ar-text="عرض تفاصيل الخدمة">وردەکاریێن خزمەتگوزاریێ</span> <span
+                aria-hidden="true">←</span></span>
           </div>
         </a>
       </div>
     </section>
     <section id="apps" class="catalog" aria-labelledby="apps-title">
-      <h2 id="apps-title" data-ar-text="التطبيقات">ئەپ</h2>
+      <h2 id="apps-title" data-ar-text="التطبيقات">پروگرام</h2>
       <div class="service-grid">
-        <a class="service-card" href="services/odoo-accounting.html" aria-labelledby="odoo-accounting-title" aria-describedby="odoo-accounting-description">
-          <img class="app-banner" src="image/odoo/odoo-accounting-banner-ku.webp" data-ar-src="image/odoo/odoo-accounting-banner-ar.webp" width="1200" height="510" alt="">
+        <a class="service-card" href="services/odoo-accounting.html" aria-labelledby="odoo-accounting-title"
+          aria-describedby="odoo-accounting-description">
+          <img class="app-banner" src="image/odoo/odoo-accounting-banner-ku.webp"
+            data-ar-src="image/odoo/odoo-accounting-banner-ar.webp" width="1200" height="510" alt="">
           <div class="card-copy">
-            <div class="app-heading"><img class="app-icon" src="image/odoo/odoo.webp" width="44" height="44" alt=""><h3 id="odoo-accounting-title" data-ar-text="تركيب نظام المحاسبة Odoo">دامەزراندنا سیستەمێ حسابداریا Odoo</h3></div>
-            <p id="odoo-accounting-description" data-ar-text="تركيب وتهيئة Odoo لإدارة فواتير العملاء والموردين والمدفوعات.">دامەزراندن و رێکخستنا Odoo بۆ فاکتور، وەسڵێن کڕینێ و پارەدانان.</p>
-            <span class="card-action"><span data-ar-text="عرض تفاصيل التطبيق">وردەکاریێن ئەپێ</span> <span aria-hidden="true">←</span></span>
+            <div class="app-heading"><img class="app-icon" src="image/odoo/odoo.webp" width="44" height="44" alt="">
+              <h3 id="odoo-accounting-title" data-ar-text="تركيب نظام المحاسبة &#x2066;Odoo&#x2069;">دامەزراندنا سیستەمێ
+                ژمێریاریا &#x2066;Odoo&#x2069;
+              </h3>
+            </div>
+            <p id="odoo-accounting-description"
+              data-ar-text="تركيب وتهيئة &#x2066;Odoo&#x2069; لإدارة فواتير العملاء والموردين والمدفوعات.">دامەزراندن و
+              رێکخستنا &#x2066;Odoo&#x2069; بۆ
+              فاکتور، وەسڵێن کڕینێ و پارەدانان.</p>
+            <span class="card-action"><span data-ar-text="عرض تفاصيل التطبيق">وردەکاریێن ئەپێ</span> <span
+                aria-hidden="true">←</span></span>
           </div>
         </a>
       </div>
@@ -79,16 +115,45 @@
     <section id="skills" class="skills" aria-labelledby="skills-title">
       <h2 id="skills-title" data-ar-text="المهارات">شارەزایی</h2>
       <div class="skill-grid">
-        <div><h3 data-ar-text="البرمجة والتطبيقات">بەرنامەسازی و ئەپ</h3><p data-ar-text="تطوير تطبيقات الهواتف وويندوز، ربط واجهات برمجة التطبيقات وإصلاح أخطاء البرمجيات.">پەرەپێدانا ئەپێن مۆبایلێ و ویندۆزێ، گرێدانا ئەپان ب API و چارەسەرکرنا خەلەتیێن کۆدی.</p><ul class="tags"><li><bdi>Flutter</bdi></li><li><bdi>Dart</bdi></li><li><bdi>C#</bdi></li><li><bdi>Java</bdi></li><li><bdi>PHP</bdi></li></ul></div><div><h3 data-ar-text="قواعد البيانات">بنگەهێن داتایێ</h3><p data-ar-text="تصميم قواعد البيانات وتطبيعها، تحسين الاستعلامات، النسخ الاحتياطي والاستعادة.">دیزاین و رێکخستنا داتایێ، باشترکرنا پرسیاران، کۆپیا پاشەکەفتێ و ڤەگەڕاندنا داتایێ.</p><ul class="tags"><li><bdi>SQL Server</bdi></li><li><bdi>MySQL</bdi></li><li><bdi>PostgreSQL</bdi></li></ul></div><div><h3 data-ar-text="أدوات تقنية">ئامیرێن تەکنیکی</h3><p data-ar-text="استخدام Odoo وتطوير وحدات Odoo Community، وإدارة الإصدارات باستخدام Git وGitHub، واستخدام Microsoft Office وتشخيص مشكلات الأجهزة والبرامج.">Odoo و پەرەپێدانا مۆدیولێن Odoo Community، Git و GitHub، Microsoft Office و چارەسەرکرنا کێشەیێن هاردوێر و سۆفتوێری.</p></div>
+        <div>
+          <h3 data-ar-text="البرمجة والتطبيقات">بەرنامەسازی و پروگرامان</h3>
+          <p data-ar-text="تطوير تطبيقات الهواتف وويندوز، ربط واجهات برمجة التطبيقات وإصلاح أخطاء البرمجيات.">پەرەپێدانا
+            پروگرامێن مۆبایلێ و ویندۆزێ، گرێدانا پروگرامان ب &#x2066;API&#x2069; و چارەسەرکرنا خەلەتیێن کۆدی.</p>
+          <ul class="tags">
+            <li><bdi>Flutter</bdi></li>
+            <li><bdi>Dart</bdi></li>
+            <li><bdi>C#</bdi></li>
+            <li><bdi>Java</bdi></li>
+            <li><bdi>PHP</bdi></li>
+          </ul>
+        </div>
+        <div>
+          <h3 data-ar-text="قواعد البيانات">بنگەهێن داتایێ</h3>
+          <p data-ar-text="تصميم قواعد البيانات وتطبيعها، النسخ الاحتياطي والاستعادة.">دیزاین و
+            رێکخستنا داتایێ، باشکرنا پرسیاران، و ڤەگەڕاندنا داتایێ.</p>
+          <ul class="tags">
+            <li><bdi>SQL Server</bdi></li>
+            <li><bdi>MySQL</bdi></li>
+            <li><bdi>PostgreSQL</bdi></li>
+          </ul>
+        </div>
+        <div>
+          <h3 data-ar-text="أدوات تقنية">ئامیرێن تەکنیکی</h3>
+          <p
+            data-ar-text="استخدام &#x2066;Odoo&#x2069; وتطوير وحدات &#x2066;Odoo Community&#x2069;، وإدارة الإصدارات باستخدام &#x2066;Git&#x2069; و&#x2066;GitHub&#x2069;، واستخدام &#x2066;Microsoft Office&#x2069; وتشخيص مشكلات الأجهزة والبرامج.">
+            پەرەپێدانا مۆدیولێن &#x2066;Odoo Community&#x2069;، بکارئینانا &#x2066;Git&#x2069; و &#x2066;GitHub&#x2069;،
+            بکارئینانا &#x2066;Microsoft Office&#x2069; و چارەسەرکرنا کێشەیێن هاردوێر و سۆفتوێری.
+          </p>
+        </div>
       </div>
-      <div class="coursework"><h3 data-ar-text="مواد دراسية تقنية">بابەتێن خواندنێ</h3><p data-ar-text="تصميم الويب وبرمجته، شبكات الحاسوب، أنظمة التشغيل، الحوسبة السحابية وتعلّم الآلة.">دیزاین و بەرنامەسازیا وێبێ، تۆڕێن کۆمپیوتەری، سیستەمێن کارپێکرنێ، حیسابکرنا ئەوری و فێربوونا ماشینی.</p></div>
+      <div class="coursework">
+        <h3 data-ar-text="مواد دراسية تقنية">بابەتێن خواندنێ</h3>
+        <p data-ar-text="تصميم الويب وبرمجته، شبكات الحاسوب، أنظمة التشغيل.">دیزاین و
+          پروگرامەسازیا وێبسایتان، تۆڕێن کۆمپیوتەری و سیستەمێن کارپێکرنێ.</p>
+      </div>
     </section>
   </main>
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <span>© <span data-ar-text="عمار برواري">عمار بەرواری</span></span>
-      <a href="https://github.com/Ammar-Barwary" data-ar-text="الملف على GitHub">پڕۆفایلا GitHub</a>
-    </div>
-  </footer>
+  <div data-site-footer></div>
 </body>
+
 </html>
