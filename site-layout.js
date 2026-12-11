@@ -21,11 +21,17 @@
           <a href="${sectionPath}#apps" data-ar-text="التطبيقات">پروگرام</a>
           <a href="${sectionPath}#skills" data-ar-text="المهارات">شارەزایی</a>
         </nav>
-        <div class="languages" role="group" aria-label="زمانێ ماڵپەڕی" data-ar-aria-label="لغة الموقع" hidden>
-          <span class="language-globe" aria-hidden="true"></span>
-          <button type="button" lang="kmr-Arab-IQ" data-language="kmr-Arab-IQ" aria-pressed="true">کوردی بادینی</button>
-          <button type="button" lang="ar" data-language="ar" aria-pressed="false">العربية</button>
-        </div>
+        <details class="languages" aria-label="زمانێ ماڵپەڕی" data-ar-aria-label="لغة الموقع" hidden>
+          <summary></summary>
+          <div class="language-options">
+            <button type="button" lang="kmr-Arab-IQ" data-language="kmr-Arab-IQ">
+              <img src="${new URL("image/flags/kurdistan.svg", siteRoot)}" alt="">کوردی بادینی
+            </button>
+            <button type="button" lang="ar" data-language="ar">
+              <img src="${new URL("image/flags/iraq.svg", siteRoot)}" alt="">العربية
+            </button>
+          </div>
+        </details>
       </div>
     </header>`;
 
